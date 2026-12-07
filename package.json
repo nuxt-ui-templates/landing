@@ -11,8 +11,8 @@
     "typecheck": "nuxt typecheck"
   },
   "dependencies": {
-    "@iconify-json/lucide": "^1.2.161",
-    "@iconify-json/simple-icons": "^1.2.104",
+    "@iconify-json/lucide": "^1.2.164",
+    "@iconify-json/simple-icons": "^1.2.105",
     "@nuxt/content": "^3.17.0",
     "@nuxt/ui": "^4.13.1",
     "@vueuse/nuxt": "^14.4.0",
@@ -26,7 +26,7 @@
     "eslint": "^10.16.0",
     "eslint-plugin-better-tailwindcss": "^4.11.0",
     "typescript": "^6.0.3",
-    "vue-tsc": "3.3.14"
+    "vue-tsc": "3.4.0"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.26.0"
 }

@@ -15,7 +15,7 @@
     "@iconify-json/simple-icons": "^1.2.106",
     "@nuxt/content": "^3.17.0",
     "@nuxt/ui": "^4.13.2",
-    "@vueuse/nuxt": "^14.4.0",
+    "@vueuse/nuxt": "^15.1.0",
     "motion-v": "^2.14.0",
     "nuxt": "^4.7.1",
     "shaders": "^4.0.7",

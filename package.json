@@ -18,7 +18,7 @@
     "@vueuse/nuxt": "^14.4.0",
     "motion-v": "^2.14.0",
     "nuxt": "^4.7.1",
-    "shaders": "^4.0.7",
+    "shaders": "^5.1.2",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
